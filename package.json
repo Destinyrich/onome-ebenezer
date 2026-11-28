@@ -1,0 +1,25 @@
+{
+  "name": "theshelf",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
+    "db:migrate": "node scripts/migrate.mjs",
+    "db:seed": "node scripts/seed.mjs",
+    "db:reset": "node scripts/migrate.mjs --fresh && node scripts/seed.mjs",
+    "make-admin": "node scripts/make-admin.mjs"
+  },
+  "dependencies": {
+    "axios": "^1.15.0",
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.2.3",
+    "jose": "^6.2.18",
+    "mysql2": "^3.24.6",
+    "next": "^16.4.6",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "react-hot-toast": "^2.6.0"
+  }
+}

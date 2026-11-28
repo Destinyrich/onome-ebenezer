@@ -1,0 +1,407 @@
+{
+ "categories": [
+  {
+   "name": "Fiction",
+   "slug": "fiction",
+   "description": "Novels and fictional storytelling across all sub-genres"
+  },
+  {
+   "name": "Non-Fiction",
+   "slug": "non-fiction",
+   "description": "True stories, facts, and real-world insights"
+  },
+  {
+   "name": "Self Help",
+   "slug": "self-help",
+   "description": "Personal growth, productivity, and mindset transformation"
+  },
+  {
+   "name": "Biography",
+   "slug": "biography",
+   "description": "Lives of remarkable people told in their own words"
+  },
+  {
+   "name": "Poetry",
+   "slug": "poetry",
+   "description": "Verse, spoken word, and lyrical literature"
+  },
+  {
+   "name": "Business",
+   "slug": "business",
+   "description": "Entrepreneurship, leadership, and professional excellence"
+  },
+  {
+   "name": "Spirituality",
+   "slug": "spirituality",
+   "description": "Faith, philosophy, inner peace, and purpose"
+  },
+  {
+   "name": "Romance",
+   "slug": "romance",
+   "description": "Love stories that warm the heart and stir the soul"
+  }
+ ],
+ "books": [
+  {
+   "title": "The Weight of Red Earth",
+   "slug": "the-weight-of-red-earth",
+   "format": "physical",
+   "category": "fiction",
+   "buy_price": 5500,
+   "rental_price_7": 1100,
+   "rental_price_14": 1900,
+   "rental_price_30": 2800,
+   "is_featured": true,
+   "pages": 342,
+   "duration_minutes": null,
+   "description": "A sweeping family saga set across three generations in the Niger Delta. When old secrets resurface after the death of a patriarch, his descendants must reckon with the true cost of silence — and the redemptive power of truth. A luminous debut novel about belonging, forgiveness, and what we inherit from those we love."
+  },
+  {
+   "title": "Echoes of Tomorrow",
+   "slug": "echoes-of-tomorrow",
+   "format": "audio",
+   "category": "fiction",
+   "buy_price": 3800,
+   "rental_price_7": 800,
+   "rental_price_14": 1400,
+   "rental_price_30": 2000,
+   "is_featured": true,
+   "pages": null,
+   "duration_minutes": 480,
+   "description": "A near-future thriller narrated in real time. When a young software engineer in Lagos discovers a backdoor in the city's AI infrastructure, she has 48 hours to decide: expose the truth and destroy her career, or stay silent and watch her city become a surveillance state. Gripping, timely, and impossible to pause."
+  },
+  {
+   "title": "Letters to My Younger Self",
+   "slug": "letters-to-my-younger-self",
+   "format": "physical",
+   "category": "self-help",
+   "buy_price": 4200,
+   "rental_price_7": 850,
+   "rental_price_14": 1500,
+   "rental_price_30": 2200,
+   "is_featured": true,
+   "pages": 256,
+   "duration_minutes": null,
+   "description": "Twelve honest letters written to the author at pivotal moments — the school dropout, the failed business, the grief, the comeback. This is not a book of polished success stories. It is a raw, deeply human account of how failure becomes fuel, and why the most important conversations are the ones we have with ourselves."
+  },
+  {
+   "title": "Voices in the Dark",
+   "slug": "voices-in-the-dark",
+   "format": "video",
+   "category": "fiction",
+   "buy_price": 6500,
+   "rental_price_7": 1300,
+   "rental_price_14": 2200,
+   "rental_price_30": 3200,
+   "is_featured": true,
+   "pages": null,
+   "duration_minutes": 210,
+   "description": "An immersive video book experience combining original narration, original score, and striking visual storytelling. Three strangers connected by a single night in Abuja — a nurse, a street preacher, and a diplomat's runaway daughter — discover that every life carries an unseen thread. Watch this book; don't just read it."
+  },
+  {
+   "title": "A Season of Rain",
+   "slug": "a-season-of-rain",
+   "format": "physical",
+   "category": "romance",
+   "buy_price": 4000,
+   "rental_price_7": 800,
+   "rental_price_14": 1400,
+   "rental_price_30": 2000,
+   "is_featured": true,
+   "pages": 298,
+   "duration_minutes": null,
+   "description": "Two childhood friends reunite in their hometown after twelve years apart. He came back to sell his late mother's house. She stayed to rebuild what was broken. Neither planned to fall in love again. A tender, unhurried love story about second chances, small-town memory, and the courage to begin again."
+  },
+  {
+   "title": "The Quiet Storm",
+   "slug": "the-quiet-storm",
+   "format": "audio",
+   "category": "self-help",
+   "buy_price": 3200,
+   "rental_price_7": 640,
+   "rental_price_14": 1100,
+   "rental_price_30": 1650,
+   "is_featured": true,
+   "pages": null,
+   "duration_minutes": 320,
+   "description": "Narrated by the author, this audiobook is part memoir, part masterclass in emotional resilience. Drawing on years of work with trauma survivors, the author delivers a compelling framework for healing quietly — without the performance of productivity that modern wellness culture demands. Essential listening for anyone rebuilding."
+  },
+  {
+   "title": "Dust and Diamonds",
+   "slug": "dust-and-diamonds",
+   "format": "video",
+   "category": "biography",
+   "buy_price": 7000,
+   "rental_price_7": 1400,
+   "rental_price_14": 2400,
+   "rental_price_30": 3500,
+   "is_featured": true,
+   "pages": null,
+   "duration_minutes": 185,
+   "description": "The video biography of a market woman who built a textile empire from a single stall in Onitsha Main Market. Told through archival footage, dramatic reenactments, and candid present-day interviews, this video book is a celebration of female entrepreneurship, quiet ambition, and the dignity of small beginnings."
+  },
+  {
+   "title": "What God Left Behind",
+   "slug": "what-god-left-behind",
+   "format": "physical",
+   "category": "spirituality",
+   "buy_price": 4800,
+   "rental_price_7": 960,
+   "rental_price_14": 1700,
+   "rental_price_30": 2500,
+   "is_featured": false,
+   "pages": 310,
+   "duration_minutes": null,
+   "description": "A deeply personal exploration of faith after loss. Written in the aftermath of a devastating personal tragedy, this book does not offer easy comfort or pat answers. Instead, it sits with doubt, asks the hard questions, and ultimately arrives at a faith more honest, more durable, and more alive than the one it replaced."
+  },
+  {
+   "title": "The Mathematics of Hunger",
+   "slug": "the-mathematics-of-hunger",
+   "format": "physical",
+   "category": "non-fiction",
+   "buy_price": 5000,
+   "rental_price_7": 1000,
+   "rental_price_14": 1750,
+   "rental_price_30": 2600,
+   "is_featured": false,
+   "pages": 384,
+   "duration_minutes": null,
+   "description": "A forensic examination of food insecurity in West Africa — its structural causes, its human cost, and the extraordinary grassroots solutions being built from the ground up. Part investigative journalism, part call to action, this book reframes hunger not as tragedy but as a solvable political problem."
+  },
+  {
+   "title": "Inheritance of Fire",
+   "slug": "inheritance-of-fire",
+   "format": "audio",
+   "category": "fiction",
+   "buy_price": 4200,
+   "rental_price_7": 840,
+   "rental_price_14": 1500,
+   "rental_price_30": 2200,
+   "is_featured": false,
+   "pages": null,
+   "duration_minutes": 540,
+   "description": "An epic historical novel set during the era of the Benin Kingdom at its height of power. When a young scribe is chosen to record the king's oral history, he discovers that the official record and the true record are two very different things. A story about power, memory, and who gets to tell the story of a people."
+  },
+  {
+   "title": "Thirty-One Days of Still",
+   "slug": "thirty-one-days-of-still",
+   "format": "physical",
+   "category": "poetry",
+   "buy_price": 2800,
+   "rental_price_7": 560,
+   "rental_price_14": 980,
+   "rental_price_30": 1450,
+   "is_featured": false,
+   "pages": 128,
+   "duration_minutes": null,
+   "description": "A collection of thirty-one poems — one for each day of a month of grief. Written after a personal loss and shared first as a private journal, these poems found their way to thousands of readers before becoming this book. Spare, precise, and profoundly moving. A companion for anyone walking through the dark."
+  },
+  {
+   "title": "The Founder's Mirror",
+   "slug": "the-founders-mirror",
+   "format": "video",
+   "category": "business",
+   "buy_price": 6000,
+   "rental_price_7": 1200,
+   "rental_price_14": 2100,
+   "rental_price_30": 3000,
+   "is_featured": false,
+   "pages": null,
+   "duration_minutes": 240,
+   "description": "A video book built for entrepreneurs. Each chapter is a case study of a Nigerian founder — their strategy, their crises, their pivot, their lesson. Between chapters, the author provides direct commentary and frameworks you can apply immediately. This is the business education the classroom never gave you."
+  },
+  {
+   "title": "Soil",
+   "slug": "soil",
+   "format": "physical",
+   "category": "fiction",
+   "buy_price": 4600,
+   "rental_price_7": 920,
+   "rental_price_14": 1600,
+   "rental_price_30": 2400,
+   "is_featured": false,
+   "pages": 268,
+   "duration_minutes": null,
+   "description": "A quiet, devastating novel about a farming family in the Middle Belt as climate shifts and old land disputes resurface. When the youngest daughter returns from the city with new ideas and old loyalties, the family must decide what to preserve and what to let go. A novel about land, identity, and love that grows in difficult ground."
+  },
+  {
+   "title": "Run Your Mind",
+   "slug": "run-your-mind",
+   "format": "audio",
+   "category": "self-help",
+   "buy_price": 3600,
+   "rental_price_7": 720,
+   "rental_price_14": 1260,
+   "rental_price_30": 1850,
+   "is_featured": false,
+   "pages": null,
+   "duration_minutes": 280,
+   "description": "The mental performance audiobook for people who are tired of being told to \"just think positive.\" Drawing on cognitive behavioural science and the author's own experience as a competitive athlete, this program walks you through twelve evidence-based practices for building mental toughness — one week at a time."
+  },
+  {
+   "title": "Woman at the Threshold",
+   "slug": "woman-at-the-threshold",
+   "format": "video",
+   "category": "biography",
+   "buy_price": 5800,
+   "rental_price_7": 1160,
+   "rental_price_14": 2000,
+   "rental_price_30": 2950,
+   "is_featured": false,
+   "pages": null,
+   "duration_minutes": 195,
+   "description": "The video memoir of a female judge who presided over some of Nigeria's most landmark cases. Told across five acts — childhood, law school, the bar, the bench, and the aftermath — this is a story about courage in institutions designed to exclude you, and what it means to use power with conscience."
+  },
+  {
+   "title": "The Blue House",
+   "slug": "the-blue-house",
+   "format": "physical",
+   "category": "romance",
+   "buy_price": 3900,
+   "rental_price_7": 780,
+   "rental_price_14": 1370,
+   "rental_price_30": 2000,
+   "is_featured": false,
+   "pages": 244,
+   "duration_minutes": null,
+   "description": "A warm, witty novel set in a shared house in Yaba, Lagos, where four housemates navigate careers, family expectations, heartbreak, and — inevitably — each other. The Blue House is the kind of book you read in a weekend and recommend for years. Funny, tender, and deeply Lagos in all the best ways."
+  }
+ ],
+ "reviewComments": [
+  {
+   "rating": 5,
+   "comment": "Absolutely captivating. I couldn't put this down — finished it in two sittings and immediately bought the next book."
+  },
+  {
+   "rating": 5,
+   "comment": "One of the best books I've read this year. The writing is precise, emotional, and completely unforgettable."
+  },
+  {
+   "rating": 4,
+   "comment": "Really enjoyed this. The story had a slow build but it paid off beautifully by the final chapter."
+  },
+  {
+   "rating": 5,
+   "comment": "I've been recommending this to everyone. The depth of character and setting is extraordinary."
+  },
+  {
+   "rating": 4,
+   "comment": "Great read. A few slow moments in the middle but overall an incredibly rewarding experience."
+  },
+  {
+   "rating": 3,
+   "comment": "Interesting premise but felt a little uneven in places. Still worth reading — just not quite what I expected."
+  },
+  {
+   "rating": 5,
+   "comment": "This book changed something in me. I can't explain it but I feel different after reading it."
+  },
+  {
+   "rating": 4,
+   "comment": "Beautifully written. The author has a real gift for making you feel like you are right there in the story."
+  },
+  {
+   "rating": 5,
+   "comment": "The rental was perfect — gave me just enough time to savour it properly. Now I'm buying my own copy."
+  },
+  {
+   "rating": 4,
+   "comment": "Wonderful. Would have given 5 stars but the ending felt slightly rushed. Still a tremendous read."
+  },
+  {
+   "rating": 5,
+   "comment": "I listen to audiobooks all day and this narration is among the best I've ever heard. Stunning production."
+  },
+  {
+   "rating": 3,
+   "comment": "Good book, not for everyone but clearly written with a lot of heart and skill."
+  }
+ ],
+ "blogCategories": [
+  {
+   "name": "Book Reviews",
+   "slug": "book-reviews"
+  },
+  {
+   "name": "Author Notes",
+   "slug": "author-notes"
+  },
+  {
+   "name": "Reading Lists",
+   "slug": "reading-lists"
+  },
+  {
+   "name": "Writing Life",
+   "slug": "writing-life"
+  },
+  {
+   "name": "Interviews",
+   "slug": "interviews"
+  }
+ ],
+ "posts": [
+  {
+   "title": "Why I write about the Niger Delta",
+   "slug": "why-i-write-about-the-niger-delta",
+   "category": "author-notes",
+   "excerpt": "A personal essay on place, memory, and moral responsibility in fiction.",
+   "content": "Every story I have ever written begins with a smell. The particular tang of creek water and crude oil that was simply the air of my childhood — that mixture of abundance and despoliation that defined the Delta. I did not choose to write about this place. It chose me.\n\nWhen I sat down to write my first novel, I tried to set it in Lagos. It was a good story, well plotted, with characters I cared for. But it felt hollow. Like a house where no one has ever cooked a meal. The sentences were correct. The emotion was missing.\n\nThe moment I moved the story back to the Delta, everything came alive. The grandmother who chewed bitter kola and never smiled in photographs. The boy who could name every type of fish by the sound of its movement through water. The schoolteacher who kept a radio tuned to the BBC at all hours as if England were just across the creek.\n\nThere is a responsibility in writing about a place that has been written about badly for so long. The Delta has been a backdrop in too many stories — a source of oil, a source of conflict, a source of grief — but rarely the subject itself. Rarely a place where people fell in love and argued over cooking and told jokes and raised difficult children and built things worth keeping.\n\nThat is what I try to write. Not the politics, though the politics are always present. Not the tragedy, though the tragedy is real. I try to write the full life of a place that deserves to be fully seen.\n\nIt is slow work. It requires a certain kind of listening. You have to be willing to sit with your characters long before you begin to write them — to learn their language, their humour, the way they hold disappointment. Only then do the sentences start to carry weight.\n\nI write about the Niger Delta because no one else will write exactly this. Because these voices are not elsewhere waiting to be found. Because if I do not write this, it is not written.\n\nThat is enough reason.",
+   "is_published": true,
+   "tags": "fiction, Niger Delta, writing process, place, memory"
+  },
+  {
+   "title": "The five books that made me a reader",
+   "slug": "five-books-that-made-me-a-reader",
+   "category": "reading-lists",
+   "excerpt": "A childhood reading list and the moments when books first became necessary.",
+   "content": "I was not a natural reader. This surprises people — particularly people who have read my work — but it is true. Books were not my first love. The creek was. Football was. Arguments were.\n\nThe first book that changed this was not a famous one. It was a dog-eared paperback my teacher confiscated from an older student and, in a moment of unclear pedagogical logic, gave to me instead. I was ten. The book was a thriller set in Johannesburg during apartheid. I remember nothing about the plot. I remember everything about the feeling — that particular suspension of self that happens when a story takes over, when you forget you are reading and simply live.\n\nAfter that, there was no going back.\n\nHere are the five books I return to when I want to remember why:\n\n**Things Fall Apart by Chinua Achebe.** I read this at twelve and understood for the first time that books could contain my world. Not just reflect it — contain it. The particular dignity of Okonkwo's tragedy, the way Achebe renders an entire civilization in prose that never condescends — I have been chasing this since.\n\n**Bel Canto by Ann Patchett.** An unlikely favourite — a novel about an opera singer held hostage in a South American mansion. But the way Patchett writes about music made me understand that great writing is itself a kind of music. Structural, rhythmic, and capable of producing feelings that have no other name.\n\n**Season of Migration to the North by Tayeb Salih.** The most devastating examination of colonialism's interior damage I have ever read. Slim, perfect, and still, decades later, the standard against which I measure ambition in fiction.\n\n**The Diary of a Young Girl by Anne Frank.** Read at fourteen. Closed the book and sat for a very long time in silence. Some books teach you the mechanics of writing. Some teach you its stakes. This one taught me its stakes.\n\n**Nervous Conditions by Tsitsi Dangarembga.** I came to this late — in my twenties — and felt the retroactive loss of not having read it at seventeen. A novel about the education of a young Zimbabwean woman that is also about everything: family, ambition, colonialism, gender, the particular violence of being expected to be grateful for a lesser life.\n\nIf you have read none of these, start with Things Fall Apart. If you have read all of them, write to me. We have things to discuss.",
+   "is_published": true,
+   "tags": "books, reading, childhood, African literature, recommendations"
+  },
+  {
+   "title": "On writing audiobooks: a different kind of intimacy",
+   "slug": "on-writing-audiobooks",
+   "category": "writing-life",
+   "excerpt": "What changes — and what stays — when your words are heard and not read.",
+   "content": "The first time I heard a professional narrator read my work, I cried. Not because it was moving, though it was. Because they were wrong.\n\nNot wrong in any technical sense. The narrator was skilled, the production was excellent. But the voice in my head — the one I had heard for two years while writing the novel — was nothing like this. The rhythm was different. The pauses were different. The weight given to certain words was completely different.\n\nThis experience changed how I write.\n\nSince that first audiobook, I have narrated my own work. This is unusual. Publishers often prefer established narrators, voices trained to carry long-form performance. I argued — and argue still — that no one understands the rhythm of a sentence better than the person who wrote it. The half-beat before a revelation. The deliberate flattening of tone that signals irony. The slight acceleration in dialogue that indicates anxiety in a character who never admits to fear.\n\nThese are not things you can annotate. They live in the writing itself, available to the person who knows what they meant.\n\nNarrating your own work is also a form of editing. You hear the weak sentences in a way the eye never catches. The ones that looked clean on the page but stumble in the mouth. The repetitions that were invisible in text and are embarrassing in audio. I have rewritten more of my work in recording studios than in any second or third draft.\n\nWhat I have learned from audiobooks has fed back into the writing. I now hear everything I write before I write it. I read every sentence aloud before it stays. The test is not whether it looks right. It is whether it sounds right — whether the rhythm carries the meaning, whether the breath falls in the right place.\n\nIn this way, audiobooks have made me a more honest writer. There is nowhere to hide in audio. The sentences must work without the visual scaffolding of the page. They must carry themselves on air.\n\nI think that is a reasonable standard for any sentence.",
+   "is_published": true,
+   "tags": "audiobooks, writing process, narration, craft, editing"
+  },
+  {
+   "title": "A reading list for difficult times",
+   "slug": "reading-list-for-difficult-times",
+   "category": "reading-lists",
+   "excerpt": "Ten books for when the world is heavy and you need words that understand.",
+   "content": "There are books for every mood, but these are the books for the hard ones. Not books that will tell you it will be okay — that promise is not always honest. These are books that will sit with you in the difficulty and make it marginally more bearable by the quality of their company.\n\n**When Breath Becomes Air — Paul Kalanithi.** A neurosurgeon's memoir written as he was dying. The prose is extraordinary; the courage is humbling.\n\n**A Grief Observed — C.S. Lewis.** Short, searingly honest, and one of the most useful things ever written about loss. It does not resolve grief; it inhabits it with you.\n\n**The Remains of the Day — Kazuo Ishiguro.** A slow, heartbreaking novel about regret and dignity. Read this when you need to be reminded that it is never too late to examine how you have spent your time.\n\n**Giovanni's Room — James Baldwin.** The most beautifully written novel I have ever read about shame and self-betrayal. Also, somehow, about love.\n\n**Gilead — Marilynne Robinson.** A letter written by an old father to a young son who will not remember him. Simultaneously about faith, mortality, and the uncountable small mercies of ordinary days.\n\n**Half of a Yellow Sun — Chimamanda Ngozi Adichie.** When grief is collective and historical, when what you carry is not only yours — this novel knows that weight.\n\n**The Bell Jar — Sylvia Plath.** Not a comfortable read, but an honest one. Sometimes the most healing thing is to feel your own experience accurately described.\n\n**Man's Search for Meaning — Viktor Frankl.** Written in concentration camps, it offers not comfort but something more durable: the radical idea that meaning can be found in any circumstance, including the worst.\n\n**Homegoing — Yaa Gyasi.** For when you need to remember that you are not the beginning or the end of your story, and that what you carry was not always yours to carry alone.\n\n**The Prophet — Kahlil Gibran.** For reading aloud. For giving to people. For returning to at forty and finding things you missed at twenty.\n\nI hope you find what you are looking for. I hope it meets you where you are.",
+   "is_published": true,
+   "tags": "books, reading, difficult times, grief, resilience, recommendations"
+  },
+  {
+   "title": "What video books can do that nothing else can",
+   "slug": "what-video-books-can-do",
+   "category": "writing-life",
+   "excerpt": "A manifesto for a new form — and why I believe it matters.",
+   "content": "I am aware that \"video book\" is an awkward phrase. It sounds like something a committee invented. It sounds like a compromise between two better things.\n\nIt is not a compromise. It is a form.\n\nLet me explain what I mean.\n\nWhen I narrate a chapter over carefully composed visuals — not film, not illustration, but something in between, something designed specifically to hold the space behind language — something happens that neither prose alone nor film alone produces. The viewer is simultaneously reading and watching. The language carries the interiority; the image carries the exterior. Together, they produce a depth that each medium struggles to achieve alone.\n\nFilm must show everything. This is its great strength and its great limitation. When a character is grieving in a film, we see the grief — the face, the shoulders, the particular way they move through rooms. This is powerful. But we do not hear the internal language of the grief. We cannot, without resort to voice-over, which cinema has always distrusted.\n\nProse gives us the internal language completely. We live inside the grief. But we lose the body, the texture of the physical world, the sensory data that, in real grief, never stops arriving regardless of what the mind is doing.\n\nVideo books hold both. The prose runs. The visuals run beneath it — not illustrating the prose, not competing with it, but creating a third space, an ambient world in which the language can breathe.\n\nI have been working in this form for two years. I have made mistakes — moments where the visuals overpower the language, where the score tells the audience what to feel before the words can. These are the mistakes of a new form finding itself.\n\nBut there have also been moments where it worked — where a viewer told me she watched one sequence four times and cried each time without fully understanding why. That is what I am after. The feeling that has no other name.\n\nI believe this form will matter. I believe the writers of the next generation will look back at these early experiments the way we look back at early cinema — with affection for the fumbling, and recognition of the potential that was always there.\n\nI am fumbling productively. I invite you to come and watch.",
+   "is_published": false,
+   "tags": "video books, storytelling, new forms, writing, craft"
+  },
+  {
+   "title": "How I research historical fiction without losing myself",
+   "slug": "how-i-research-historical-fiction",
+   "category": "writing-life",
+   "excerpt": "On archives, imagination, and the ethics of filling in the silences.",
+   "content": "Research for historical fiction is an act of controlled obsession. You must know everything. You must use almost none of it.\n\nThe novelist who deploys every fact they have discovered is writing a textbook. The novelist who deploys none of it is writing historical fantasy. The art is the selection — finding the detail that is both accurate and alive, that anchors the reader in time without interrupting the story.\n\nMy process begins in archives, which I love and which I would not recommend to anyone who values their sense of time. An archive is a place where hours vanish. You arrive at nine with clear intentions. You look up and it is three in the afternoon and you have filled sixteen pages of notes about the price of palm oil in 1897 and you are not sorry.\n\nThis material mostly does not appear in the novels. It appears beneath them, in the confidence of the sentences, in the way a character picks up an object or speaks about the weather or measures a distance. You cannot fake this grounding. Readers feel its presence or absence without being able to name what they feel.\n\nThe harder question is what to do with the silences — the places where the archive has nothing to say. Historical records are almost universally the records of men in power. Women, servants, the poor, the young: they appear at the margins, if at all. Writing their lives requires imagination operating within constraint.\n\nThe constraint is honesty. I cannot invent a world that contradicts the material record. But I can inhabit the spaces the record never entered.\n\nI try to ask: given everything I know about this time and place, what is plausible? What is consistent with the documented world? And then I invent within that plausibility — not freely, but carefully, with the discipline that fiction owes to the dead.\n\nWe owe the dead accuracy where we can achieve it. We owe them imagination where we cannot.",
+   "is_published": false,
+   "tags": "historical fiction, research, writing process, archives, craft"
+  }
+ ],
+ "commentTexts": [
+  "This resonated deeply with me. Thank you for writing so honestly.",
+  "I shared this with my book club and we spent an hour discussing it. Remarkable piece.",
+  "The point about audiobook narration is something I had never considered before. Changed how I listen.",
+  "Your recommendations never miss. Already added three of these to my cart.",
+  "This is why I read. Thank you for putting into words something I have felt but could never articulate.",
+  "Waiting for the next piece already. Your writing is like a conversation with the wisest version of myself.",
+  "I reread this twice. There is so much here. Grateful for every word."
+ ]
+}
